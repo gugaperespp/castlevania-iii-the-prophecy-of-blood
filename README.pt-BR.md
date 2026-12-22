@@ -9,7 +9,7 @@ Em 1476, Trevor Belmont parte para enfrentar Drácula com lembranças de uma bat
 | | | |
 |---|---|---|
 | ![Floresta](images/1-forest.png) | ![Cavernas](images/2-caverns.png) | ![Estátuas](images/3-statues.png) |
-| ![Cidade afundada](images/5-sunken-city.png) | ![Pântano](images/6-swamp.png) | ![Masmorra](images/7-dungeon.png) |
+| ![Cidade afundada](images/5-sunken-city.png) | ![Pântano](images/6-swamp.png) | ![A Morte no cemitério](images/7-graveyard.png) |
 | ![Slots](images/4-slots.png) | ![Mapa](images/8-map.png) | ![Capela](images/9-chapel.png) |
 
 ## O que há de novo

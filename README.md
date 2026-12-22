@@ -9,7 +9,7 @@ In 1476, Trevor Belmont sets out to face Dracula while carrying memories of a ba
 | | | |
 |---|---|---|
 | ![Forest](images/1-forest.png) | ![Caverns](images/2-caverns.png) | ![Statues](images/3-statues.png) |
-| ![Sunken city](images/5-sunken-city.png) | ![Swamp](images/6-swamp.png) | ![Dungeon](images/7-dungeon.png) |
+| ![Sunken city](images/5-sunken-city.png) | ![Swamp](images/6-swamp.png) | ![Death in the graveyard](images/7-graveyard.png) |
 | ![Save slots](images/4-slots.png) | ![Map](images/8-map.png) | ![Chapel](images/9-chapel.png) |
 
 ## What is new
