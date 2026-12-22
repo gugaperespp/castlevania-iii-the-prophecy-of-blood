@@ -1,0 +1,13 @@
+# never commit ROMs, patches or builds
+*.nes
+*.bps
+*.ips
+*.sav
+*.zip
+*.dylib
+*.dll
+build/
+roms/
+.DS_Store
+._*
+__pycache__/

@@ -1,0 +1,29 @@
+CASTLEVANIA III - THE PROPHECY OF BLOOD  (Windows)
+==================================================
+
+COMO JOGAR
+1. Abra "Castlevania III - The Prophecy of Blood.exe".
+   Se o Windows mostrar "O Windows protegeu o computador", clique em
+   "Mais informações" e depois em "Executar assim mesmo".
+2. O app pede a sua ROM do Castlevania III. O nome exato é:
+       Castlevania III - Dracula's Curse (USA).nes
+       CRC32 ED2465BE
+   Aceita .nes (com ou sem cabeçalho) ou .zip. Arraste para a janela ou
+   clique em "Escolher arquivo". Só precisa fazer isso uma vez.
+3. Jogue. Esc (ou Select+Start no controle) abre o menu.
+   F11, Alt+Enter ou duplo clique: tela cheia.
+
+O jogo salva sozinho nos slots do próprio jogo. Não há save states.
+
+Controles: teclado, Xbox, PlayStation, Switch, 8BitDo e a maioria dos
+controles USB. Troque os botões em Controles.
+
+Mantenha os arquivos .dll na mesma pasta do .exe.
+Este app não contém a ROM da Konami nem distribui o jogo original.
+O emulador é o Nestopia (GPL-2.0): código em github.com/libretro/nestopia.
+
+------------------------------------------------------------------------
+HOW TO PLAY
+Open the .exe, give it your "Castlevania III - Dracula's Curse (USA).nes"
+(CRC32 ED2465BE), and play. Esc (or Select+Start on a controller) opens
+the menu; F11 / Alt+Enter / double-click toggles full screen.
