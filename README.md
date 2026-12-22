@@ -48,7 +48,7 @@ Open an [issue](../../issues) with the stage shown in the HUD (for example, `BLK
 
 ## Credits
 
-Concept, story, direction and playtesting: **GUGASP** (Brazil). Made with AI assistance for code and painted screens.
+Concept, story, direction and playtesting: **GUGASP** (Brazil). Made with AI assistance for code and painted screens, and played for about 90 hours before release. Found a bug? Please [report it](../../issues).
 
 Emulation in the apps: [Nestopia](https://github.com/libretro/nestopia) (GPL-2.0).
 

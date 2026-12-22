@@ -48,7 +48,7 @@ Abra uma [issue](../../issues) com a fase que aparece no alto da tela (por exemp
 
 ## Créditos
 
-Ideia, história, direção e testes: **GUGASP** (Brasil). Feito com ajuda de IA no código e nas telas pintadas.
+Ideia, história, direção e testes: **GUGASP** (Brasil). Feito com ajuda de IA no código e nas telas pintadas, e jogado por cerca de 90 horas antes do lançamento. Achou um bug? [Conte para a gente](../../issues).
 
 Emulação nos apps: [Nestopia](https://github.com/libretro/nestopia) (GPL-2.0).
 
