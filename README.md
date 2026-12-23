@@ -41,6 +41,10 @@ The apps ask for your ROM once, check it, apply the patch and start the game. Th
 
 **Using the patch:** apply the `.bps` with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Floating IPS. The game uses mapper 5 (MMC5) with 1 MB PRG + 1 MB CHR, so it needs an emulator with good MMC5 support, such as Mesen or Nestopia. On a real console, use an EverDrive N8 Pro; the original EverDrive N8 does not support a game this large.
 
+## About the Japanese soundtrack
+
+*Akumajou Densetsu* uses Konami's VRC6 chip for its extra sound channels, while this hack is built on the MMC5, the chip of the US version, which the new painted screens depend on. A cartridge can use one or the other, never both, so the Japanese music can't be added. The original US soundtrack is kept.
+
 ## Reporting a bug
 
 Open an [issue](../../issues) with the stage shown in the HUD (for example, `BLK 3-0A`), what happened, how you are playing, and a screenshot. A save state from your emulator helps a lot. Please do not attach ROMs.
