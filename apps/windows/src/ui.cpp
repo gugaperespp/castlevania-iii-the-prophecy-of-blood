@@ -150,7 +150,8 @@ bool init() {
     // fontes do sistema: Segoe UI no Windows (na pasta do Windows, que nem sempre é C:\\Windows)
     static std::string win = std::string(SDL_getenv("WINDIR") ? SDL_getenv("WINDIR") : "C:\\Windows") + "\\Fonts\\";
     static std::string seg = win + "segoeui.ttf", sym = win + "seguisym.ttf";
-    static const char* ui_fonts[] = {seg.c_str(), "/System/Library/Fonts/Supplemental/Arial.ttf",
+    static std::string dejavu = base_dir() + "DejaVuSans.ttf";   // vai junto na versão Linux
+    static const char* ui_fonts[] = {seg.c_str(), dejavu.c_str(), "/System/Library/Fonts/Supplemental/Arial.ttf",
                                      "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", nullptr};
     static const char* sym_fonts[] = {sym.c_str(), "/System/Library/Fonts/Apple Symbols.ttf", nullptr};
     add_system_font(ui_fonts, false);

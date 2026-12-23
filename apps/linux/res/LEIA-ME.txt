@@ -1,0 +1,41 @@
+CASTLEVANIA III - THE PROPHECY OF BLOOD  (Linux, BETA)
+======================================================
+
+VERSÃO BETA: testada só em máquina virtual, ainda não em um PC com Linux
+nem no Steam Deck. Achou um problema? Conte em
+github.com/gugaperespp/castlevania-iii-the-prophecy-of-blood/issues
+
+COMO JOGAR
+1. Extraia o ZIP e abra "Castlevania III - The Prophecy of Blood.AppImage".
+   Se não abrir: botão direito, Propriedades, Permissões, e marque
+   "Permitir executar como programa".
+   Se ainda assim não abrir, falta o FUSE (pacote fuse3). Instale-o ou abra
+   pelo terminal, na pasta do arquivo:
+       ./Castlevania*.AppImage --appimage-extract-and-run
+2. O app pede a sua ROM do Castlevania III. O nome exato é:
+       Castlevania III - Dracula's Curse (USA).nes
+       CRC32 ED2465BE
+   Aceita .nes (com ou sem cabeçalho) ou .zip. Arraste para a janela ou
+   clique em "Escolher arquivo". Só precisa fazer isso uma vez.
+3. Jogue. Esc (ou Select+Start no controle) abre o menu.
+   F11, Alt+Enter ou duplo clique: tela cheia.
+
+Precisa de Linux de 64 bits (x86_64), de 2022 em diante, com OpenGL 3.2.
+
+O jogo salva sozinho nos slots do próprio jogo. Não há save states.
+O arquivo fica em ~/.local/share/GUGASP/The Prophecy of Blood.
+
+Este app não contém a ROM da Konami nem distribui o jogo original.
+O emulador é o Nestopia (GPL-2.0): código em github.com/libretro/nestopia.
+
+------------------------------------------------------------------------
+BETA: tested only in a virtual machine, not yet on a real Linux PC or
+Steam Deck. Please report problems at the GitHub address above.
+
+HOW TO PLAY
+Extract the ZIP and open the .AppImage (if it doesn't start, mark it as
+executable in its Properties > Permissions; if it still does not, install
+the fuse3 package, or run it in a terminal with --appimage-extract-and-run). Give it your
+"Castlevania III - Dracula's Curse (USA).nes" (CRC32 ED2465BE), and play.
+Esc (or Select+Start on a controller) opens the menu; F11 / Alt+Enter /
+double-click toggles full screen. Needs 64-bit Linux from 2022 or later.

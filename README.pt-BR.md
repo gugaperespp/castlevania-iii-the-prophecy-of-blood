@@ -32,9 +32,12 @@ Está tudo na [página de Releases](../../releases/latest). **Nenhuma ROM está 
 |---|---|
 | `...-Mac.zip` | macOS 13 ou mais novo, Apple Silicon e Intel |
 | `...-Windows.zip` | Windows 64 bits |
+| `...-Linux.zip` | **Beta.** Linux 64 bits (x86_64), de 2022 em diante |
 | `...-Patch-IPS-BPS.zip` | Emuladores e flash carts |
 
 Os apps pedem a sua ROM uma vez, conferem, aplicam o patch e abrem o jogo. Funcionam com teclado e controles USB, têm filtros de vídeo e tela cheia.
+
+**Linux (beta):** extraia o ZIP e abra o `.AppImage`. Se não abrir, permita que ele seja executado como programa nas propriedades do arquivo. Só foi testado em máquina virtual, ainda não em um PC de verdade nem no Steam Deck, então [relatos](../../issues) são muito bem-vindos.
 
 **Usando o patch:** aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) ou o Floating IPS. O jogo usa o mapper 5 (MMC5) com 1 MB de PRG + 1 MB de CHR e precisa de um emulador com bom suporte ao MMC5, como Mesen ou Nestopia. No console, use um EverDrive N8 Pro; o EverDrive N8 original não aceita um jogo desse tamanho.
 
@@ -44,7 +47,7 @@ Abra uma [issue](../../issues) com a fase que aparece no alto da tela (por exemp
 
 ## Código
 
-[`apps/`](apps) tem o código dos apps de Mac e Windows. O código do hack não é publicado porque contém material dos jogos originais.
+[`apps/`](apps) tem o código dos apps de Mac, Windows e Linux. O código do hack não é publicado porque contém material dos jogos originais.
 
 ## Créditos
 

@@ -8,6 +8,8 @@
 #include <cstring>
 #if defined(_WIN32)
 #include <windows.h>
+#elif defined(__linux__)
+#include <unistd.h>
 #endif
 
 std::string exe_path;
@@ -22,6 +24,10 @@ static std::string find_exe(char** argv) {
         int k = WideCharToMultiByte(CP_UTF8, 0, w, (int)n, u, sizeof u - 1, nullptr, nullptr);
         if (k > 0) return std::string(u, k);
     }
+#elif defined(__linux__)
+    char u[4096];
+    ssize_t n = readlink("/proc/self/exe", u, sizeof u);
+    if (n > 0 && n < (ssize_t)sizeof u) return std::string(u, n);
 #endif
     return argv[0];
 }
@@ -36,10 +42,13 @@ int main(int argc, char** argv) {
     SDL_SetHint(SDL_HINT_VIDEO_ALLOW_SCREENSAVER, "0");
     SDL_SetHint(SDL_HINT_WINDOWS_INTRESOURCE_ICON, "1");
     SDL_SetHint(SDL_HINT_WINDOWS_INTRESOURCE_ICON_SMALL, "1");
-    if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_AUDIO | SDL_INIT_GAMEPAD | SDL_INIT_JOYSTICK)) {
+    if (!SDL_Init(SDL_INIT_VIDEO)) {
         SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "The Prophecy of Blood", SDL_GetError(), nullptr);
         return 1;
     }
+    // sem som ou sem controle o jogo abre do mesmo jeito
+    if (!SDL_Init(SDL_INIT_AUDIO)) SDL_Log("sem som: %s", SDL_GetError());
+    if (!SDL_Init(SDL_INIT_GAMEPAD | SDL_INIT_JOYSTICK)) SDL_Log("sem controle: %s", SDL_GetError());
     cfg.load();
     input::init();
 
@@ -53,6 +62,9 @@ int main(int argc, char** argv) {
     float ds = SDL_GetDisplayContentScale(SDL_GetPrimaryDisplay());
 #if defined(__APPLE__)
     ds = 1;
+#elif defined(__linux__)
+    // no Wayland a janela é medida em pontos, como no Mac; no X11, em pixels
+    if (const char* vd = SDL_GetCurrentVideoDriver()) if (!strcmp(vd, "wayland")) ds = 1;
 #endif
     if (ds < 1) ds = 1;
     const SDL_DisplayMode* dm = SDL_GetDesktopDisplayMode(SDL_GetPrimaryDisplay());

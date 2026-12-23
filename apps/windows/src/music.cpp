@@ -81,6 +81,7 @@ void update(bool want, float volume) {
             else { SDL_RemovePath(tmp.c_str()); tried = true; }
         }
     }
+    if (!SDL_WasInit(SDL_INIT_AUDIO)) return;      // computador sem som
     if (!want) {
         if (playing && stream) { SDL_PauseAudioStreamDevice(stream); playing = false; }
         return;

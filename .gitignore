@@ -6,6 +6,9 @@
 *.zip
 *.dylib
 *.dll
+*.so
+*.AppImage
+*.tar.gz
 build/
 roms/
 .DS_Store

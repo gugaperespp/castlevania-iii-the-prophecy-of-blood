@@ -32,9 +32,12 @@ Everything is on the [Releases page](../../releases/latest). **No ROM is include
 |---|---|
 | `...-Mac.zip` | macOS 13 or later, Apple Silicon and Intel |
 | `...-Windows.zip` | Windows, 64-bit |
+| `...-Linux.zip` | **Beta.** Linux, 64-bit (x86_64), from 2022 or later |
 | `...-Patch-IPS-BPS.zip` | Emulators and flash carts |
 
 The apps ask for your ROM once, check it, apply the patch and start the game. They support keyboard and USB controllers, video filters and full screen.
+
+**Linux (beta):** extract the ZIP and open the `.AppImage`. If it does not start, allow it to run as a program in the file properties. It has only been tested in a virtual machine, not yet on a real PC or a Steam Deck, so [reports](../../issues) are very welcome.
 
 **Using the patch:** apply the `.bps` with [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Floating IPS. The game uses mapper 5 (MMC5) with 1 MB PRG + 1 MB CHR, so it needs an emulator with good MMC5 support, such as Mesen or Nestopia. On a real console, use an EverDrive N8 Pro; the original EverDrive N8 does not support a game this large.
 
@@ -44,7 +47,7 @@ Open an [issue](../../issues) with the stage shown in the HUD (for example, `BLK
 
 ## Source code
 
-[`apps/`](apps) has the source of the Mac and Windows apps. The source of the hack itself is not published because it contains material from the original games.
+[`apps/`](apps) has the source of the Mac, Windows and Linux apps. The source of the hack itself is not published because it contains material from the original games.
 
 ## Credits
 
